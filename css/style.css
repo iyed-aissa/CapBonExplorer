@@ -391,6 +391,124 @@ body.darkmode a:not(.btn):not(.navbar-brand):not(.nav-link) {
   color: var(--accent);
 }
 
+/* activites */
+
+.filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 22px 0 12px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(28, 74, 64, 0.055);
+}
+
+.filters input {
+  flex: 1 1 260px;
+}
+.filters select {
+  flex: 0 1 190px;
+}
+
+input,
+select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  font: inherit;
+  background: var(--surface);
+  color: var(--text);
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(8, 125, 109, 0.12);
+}
+.muted {
+  color: var(--muted);
+}
+#count {
+  display: block;
+  margin: 10px 0 18px;
+  color: var(--muted);
+}
+#empty {
+  padding: 28px;
+  text-align: center;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+}
+
+#activity-list .card-body {
+  display: flex;
+  flex-direction: column;
+}
+#activity-list .details-btn {
+  margin-top: auto;
+}
+#activity-list .reserve-btn {
+  margin-top: 8px;
+  background: var(--surface-alt);
+  color: var(--primary);
+  box-shadow: none;
+}
+#activity-list .reserve-btn:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 18, 16, 0.68);
+  z-index: 2000;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(6px);
+}
+
+.modal.show {
+  display: flex;
+}
+
+.modal-content {
+  position: relative;
+  background: var(--surface);
+  color: var(--text);
+  padding: 30px;
+  max-width: 560px;
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.25);
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  border: 0;
+  font-size: 1.35rem;
+  width: 38px;
+  height: 38px;
+  background: var(--surface-alt);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  text-align: center;
+  color: var(--heading);
+  cursor: pointer;
+}
+
+/* responsive */
+
 @media (max-width: 750px) {
   .explorez {
     min-height: 330px;
@@ -404,8 +522,6 @@ body.darkmode a:not(.btn):not(.navbar-brand):not(.nav-link) {
     grid-template-columns: 1fr;
   }
 }
-
-/* responsive */
 
 @media (max-width: 991.98px) {
   .capbon-navbar .nav-wrap {
