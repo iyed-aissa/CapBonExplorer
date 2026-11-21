@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact / FAQ | Cap Bon Explorer</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-light capbon-navbar">
+        <div class="container nav-wrap">
+          <a class="navbar-brand logo" href="index.html">Cap Bon Explorer</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar"
+            aria-expanded="false"
+            aria-label="Ouvrir le menu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNavbar">
+            <div class="navbar-nav ms-auto">
+              <a class="nav-link" href="index.html"
+                >Accueil</a
+              >
+              <a class="nav-link" href="activites.html">Activités</a>
+              <a class="nav-link" href="agenda.html">Agenda</a>
+              <a class="nav-link" href="reservation.html">Réservation</a>
+              <a class="nav-link active" href="contact.html" aria-current="page">Contact / FAQ</a>
+            </div>
+          </div>
+
+          <button
+            id="modebtn"
+            class="theme-toggle"
+            type="button"
+            aria-label="Activer le mode sombre"
+            title="Activer le mode sombre"
+          >
+            🌙
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main class="container-fluid">
+      <div class="page-hero">
+        <h1>Contact et FAQ</h1>
+        <p>Retrouvez nos coordonnées, horaires et réponses aux questions les plus fréquentes.</p>
+      </div>
+      <div class="grid">
+        <section class="info-box">
+          <h2>Nous contacter</h2>
+          <p>
+            <strong>Adresse :</strong> 12 avenue de la République, Nabeul,
+            Tunisie
+          </p>
+          <p><strong>Téléphone :</strong> +216 92 000 000</p>
+          <p><strong>E-mail :</strong> contact@capbon-explorer.tn</p>
+          <h3>Horaires d'accueil</h3>
+          <ul>
+            <li>Lundi – Vendredi : 08:00 – 17:00</li>
+            <li>Samedi : 08:00 – 13:00</li>
+            <li>Dimanche : fermé</li>
+          </ul>
+        </section>
+        <section class="info-box">
+          <h2>Localisation</h2>
+          <div class="card-visual" style="height: 220px">
+            <img src="images/cap-bon.jpg" alt="" />
+          </div>
+          <p class="muted">
+            Illustration indicative de notre localisation à Nabeul.
+          </p>
+        </section>
+      </div>
+      <section class="section">
+        <h2>Questions fréquentes</h2>
+        <div class="faq-item">
+          <button type="button">Comment choisir une activité ?</button>
+          <div class="faq-answer">
+            Consultez la page Activités, utilisez la recherche ou le filtre,
+            puis ouvrez les détails.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button">La réservation est-elle réelle ?</button>
+          <div class="faq-answer">
+            Non. Le formulaire calcule uniquement une estimation à l'écran.
+            Aucun paiement ou envoi de données n'est effectué.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button">Comment obtenir le prix ?</button>
+          <div class="faq-answer">
+            Le prix par personne est indiqué sur chaque activité et le total est
+            calculé dans la page Réservation.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button">Une remise est-elle disponible ?</button>
+          <div class="faq-answer">
+            Une remise de 10 % est appliquée automatiquement à partir de quatre
+            participants.
+          </div>
+        </div>
+      </section>
+      <section class="section form-box">
+        <h2>Mini-formulaire de contact</h2>
+        <form id="contact-form">
+          <label for="cname">Nom</label><input id="cname" required /><label
+            for="cemail"
+            >E-mail</label
+          ><input id="cemail" type="email" required /><label for="subject"
+            >Sujet</label
+          ><input id="subject" required /><label for="message">Message</label
+          ><textarea id="message" rows="4" required></textarea
+          ><button class="btn" style="margin-top: 12px">Envoyer</button>
+        </form>
+        <p id="contact-confirm" class="notice" style="display: none">
+          Message simulé : merci pour votre intérêt !
+        </p>
+      </section>
+    </main>
+    <footer>
+      <p>Cap Bon Explorer — Projet pédagogique</p>
+      <p>
+        <a href="index.html">Accueil</a> ·
+        <a href="activites.html">Activités</a> ·
+        <a href="reservation.html">Réservation</a>
+      </p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/darkmode.js"></script>
+    <script>
+      document
+        .querySelectorAll(".faq-item button")
+        .forEach((button) =>
+          button.addEventListener("click", () =>
+            button.nextElementSibling.classList.toggle("open"),
+          ),
+        );
+      document
+        .getElementById("contact-form")
+        .addEventListener("submit", (event) => {
+          event.preventDefault();
+          if (event.target.checkValidity()) {
+            document.getElementById("contact-confirm").style.display = "block";
+            event.target.reset();
+          }
+        });
+    </script>
+  </body>
+</html>
