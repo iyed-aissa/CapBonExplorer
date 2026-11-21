@@ -17,5 +17,5 @@ Ouvrir simplement `index.html` dans un navigateur.
 - `js/app.js` : données des activités
 - `js/activites.js` : recherche et filtres
 - `js/reservation.js` : calcul et validation
-
+- `js/darkmode.js` : darkmode
 Les données de contact et les tarifs sont fictifs. Le formulaire de réservation est une simulation locale.
