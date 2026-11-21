@@ -14,7 +14,7 @@ Ouvrir simplement `index.html` dans un navigateur.
 
 ## Organisation
 - `css/style.css` : styles personnalisés
-- `js/activities-data.js` : données des activités
+- `js/app.js` : données des activités
 - `js/activites.js` : recherche et filtres
 - `js/reservation.js` : calcul et validation
 
