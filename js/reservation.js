@@ -32,7 +32,7 @@ if (requestedActivity && activities.some((a) => a.id === requestedActivity)) {
 }
 participants = document.getElementById("participants");
 dateInput = document.getElementById("date");
-dateInput.min = new Date().toISOString().split("T")[0];
+dateA = new Date();
 
 function calculate() {
   activity = activities.find((a) => a.id === activitySelect.value);
@@ -85,8 +85,8 @@ form.addEventListener("submit", (event) => {
     error.textContent = "Le nombre de participants doit être entre 1 et 6.";
     return;
   }
-
-  if (dateInput.value < dateInput.min) {
+  selectedDate = new Date(dateInput.value);
+  if (selectedDate < dateA) {
     error.textContent = "La date ne peut pas être passée.";
     return;
   }
